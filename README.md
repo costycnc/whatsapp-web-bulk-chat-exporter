@@ -35,7 +35,8 @@ pip install pyautogui
 ### Step 1: Starting Chat Row & Scrolling (`CHAT_LIST` & `SCROLL_STEP`)
 Hover over a chat row in the left sidebar (`CHAT_LIST_X, CHAT_LIST_Y`). This exact spot is clicked to **open each chat** at the start of the loop, and the mouse returns here at the end of the cycle to **scroll down** (`SCROLL_STEP = -72` pixels) to the next conversation:
 
-<img width="812" height="733" alt="image" src="https://github.com/user-attachments/assets/525e2f3f-c3f8-4177-9461-ad6f59084515" />
+<img width="806" height="520" alt="image" src="https://github.com/user-attachments/assets/b4f9fe8a-99d0-4297-97d6-775d5fca0c28" />
+
 
 
 
