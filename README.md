@@ -32,25 +32,36 @@ pip install pyautogui
    ```
 2. Hover your mouse over the target spots shown below and read the live `Mouse -> X: ... Y: ...` coordinates at the top of the floating window. Update the constants at the top of `wa_chat_exporter.py` if needed.
 
-### Step 1 & 2: Chat Row & Three-Dots Menu (`CHAT_LIST` & `MENU_BTN`)
-Hover over a chat row in the left sidebar (`CHAT_LIST_X, CHAT_LIST_Y`) and the three-dots icon `⋮` at the top-right (`MENU_BTN_X, MENU_BTN_Y`):
+### Step 1: Starting Chat Row & Scrolling (`CHAT_LIST` & `SCROLL_STEP`)
+Hover over a chat row in the left sidebar (`CHAT_LIST_X, CHAT_LIST_Y`). This exact spot is clicked to **open each chat** at the start of the loop, and the mouse returns here at the end of the cycle to **scroll down** (`SCROLL_STEP = -72` pixels) to the next conversation:
 
-![Chat List and Menu Coordinates](1.jpg)
+<img width="812" height="733" alt="image" src="https://github.com/user-attachments/assets/ffae8b5b-4d19-4a7b-abeb-53a047eee9f1" />
+
+
+### Step 2: Chat Three-Dots Menu (`MENU_BTN`)
+Hover over the three-dots menu icon `⋮` inside the top-right header of the opened chat (`MENU_BTN_X, MENU_BTN_Y`):
+
+
+<img width="664" height="585" alt="image" src="https://github.com/user-attachments/assets/e4972cde-e176-4c5a-bc01-20dfcd610657" />
+
 
 ### Step 3: Dropdown Menu Detection & "Export Chat" (`FIRST_ITEM` & `EXPORT_CHAT`)
 Open the three-dots menu on an unsaved number (`+...`). The script checks the first item (*"Add to contacts"*) and clicks **"Export chat"** (`EXPORT_CHAT_X, EXPORT_CHAT_Y`):
 
-![Dropdown Menu and Export Chat](2.jpg)
+<img width="1026" height="585" alt="image" src="https://github.com/user-attachments/assets/8cf3fb15-cacf-45b1-b99b-fd8d350e4cf4" />
+
 
 ### Step 4: Export Confirmation Modal (`CONFIRM_EXP`)
 Record the coordinates of the black **"Export"** button in the center popup (`CONFIRM_EXP_X, CONFIRM_EXP_Y`):
 
-![Export Confirmation Button](3.jpg)
+<img width="870" height="547" alt="image" src="https://github.com/user-attachments/assets/667ca11d-91ad-4a5b-aa6c-43bc61c5771b" />
+
 
 ### Step 5: Windows Save Dialog (`WIN_SAVE`)
 Record the coordinates of the **"Save"** button in the Windows file dialog (`WIN_SAVE_X, WIN_SAVE_Y`):
 
-![Windows Save Dialog](4.jpg)
+<img width="973" height="683" alt="image" src="https://github.com/user-attachments/assets/464cc3fc-4c00-4788-911e-e405317e81f9" />
+
 
 ## 🚀 Running the Exporter
 
