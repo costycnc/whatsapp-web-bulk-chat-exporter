@@ -61,7 +61,8 @@ Record the coordinates of the black **"Export"** button in the center popup (`CO
 ### Step 5: Windows Save Dialog (`WIN_SAVE`)
 Record the coordinates of the **"Save"** button in the Windows file dialog (`WIN_SAVE_X, WIN_SAVE_Y`):
 
-<img width="973" height="683" alt="image" src="https://github.com/user-attachments/assets/464cc3fc-4c00-4788-911e-e405317e81f9" />
+<img width="973" height="683" alt="image" src="https://github.com/user-attachments/assets/33e77bd3-cdc4-49ca-af6f-8f299c0e2eac" />
+
 
 
 ## 🚀 Running the Exporter
