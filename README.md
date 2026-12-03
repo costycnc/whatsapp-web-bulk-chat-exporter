@@ -75,3 +75,11 @@ Record the coordinates of the **"Save"** button in the Windows file dialog (`WIN
 ## 📄 License
 
 MIT License — free to use, modify, and share.
+
+## 👤 Author
+
+Created by **CostyCNC** — DIY CNC Hot Wire Foam Cutters, Electronics & Open-Source Tools.
+- Website: [costycnc.it](https://costycnc.it)
+- YouTube: [youtube](https://www.youtube.com/@bobyca2003)
+- GitHub: ([https://github.com](https://github.com/costycnc?tab=repositories)
+
