@@ -81,5 +81,5 @@ MIT License — free to use, modify, and share.
 Created by **CostyCNC** — DIY CNC Hot Wire Foam Cutters, Electronics & Open-Source Tools.
 - Website: [costycnc.it](https://costycnc.it)
 - YouTube: [youtube](https://www.youtube.com/@bobyca2003)
-- GitHub: ([https://github.com](https://github.com/costycnc?tab=repositories)
+- GitHub: [https://github.com](https://github.com/costycnc?tab=repositories)
 
